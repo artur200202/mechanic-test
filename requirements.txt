@@ -5,3 +5,4 @@ python-jose
 psycopg2-binary
 werkzeug
 gunicorn
+pytest
